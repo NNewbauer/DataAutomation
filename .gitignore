@@ -1,0 +1,62 @@
+# -----------------------------
+# Python / Virtual Environment
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyz
+*.pyw
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.sync/
+.sync/*
+sync/
+sync/*
+
+# VSCode settings
+.vscode/
+.idea/
+
+# -----------------------------
+# SQLite Database + Data Files
+# -----------------------------
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.sqlite-journal
+
+# If you want to keep raw_orders_sample.json in Git, remove this:
+# data/raw_orders_sample.json
+
+# -----------------------------
+# Logs
+# -----------------------------
+logs/
+*.log
+
+# -----------------------------
+# Build / Packaging Files
+# -----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -----------------------------
+# MacOS system files
+# -----------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# -----------------------------
+# Misc
+# -----------------------------
+*.bak
+*.swp
+*.tmp
+*.orig

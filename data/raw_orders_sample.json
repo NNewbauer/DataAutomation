@@ -1,0 +1,68 @@
+[
+  {
+    "orderId": "WEB-1001",
+    "orderDate": "2025-11-20T14:32:00Z",
+    "status": "paid",
+    "customer": {
+      "email": "jane@example.com",
+      "name": "Jane Doe",
+      "shippingAddress": "123 Main St, St Louis, MO 63101"
+    },
+    "items": [
+      {
+        "sku": "DOG-FOOD-XL",
+        "name": "Extra Large Dog Food",
+        "qty": 2,
+        "unitPrice": 39.99
+      },
+      {
+        "sku": "CAT-TOY-01",
+        "name": "Hanging Mouse Cat Toy",
+        "qty": 1,
+        "unitPrice": 5.99
+      }
+    ]
+  },
+  {
+    "orderId": "WEB-1002",
+    "orderDate": "2025-11-21T09:05:00Z",
+    "status": "paid",
+    "customer": {
+      "email": "mark@example.com",
+      "name": "Mark Spencer",
+      "shippingAddress": "456 Oak Ave, St Charles, MO 63301"
+    },
+    "items": [
+      {
+        "sku": "DOG-FOOD-XL",
+        "name": "Extra Large Dog Food",
+        "qty": 1,
+        "unitPrice": 39.99
+      },
+      {
+        "sku": "DOG-TREAT-01",
+        "name": "Chewy Dog Treats",
+        "qty": 3,
+        "unitPrice": 7.49
+      }
+    ]
+  },
+  {
+    "orderId": "WEB-1003",
+    "orderDate": "2025-11-21T16:48:00Z",
+    "status": "paid",
+    "customer": {
+      "email": "sarah@example.com",
+      "name": "Sarah Lane",
+      "shippingAddress": "789 Pine St, Collinsville, IL 62234"
+    },
+    "items": [
+      {
+        "sku": "CAT-FOOD-REG",
+        "name": "Regular Cat Food",
+        "qty": 4,
+        "unitPrice": 19.99
+      }
+    ]
+  }
+]
